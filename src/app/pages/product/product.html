@@ -1,0 +1,20 @@
+<div style="margin-top: 56px;">
+  <div class="product-hero text-center py-5">
+    <div class="container py-3">
+      <h1 class="fw-bold display-5">Our <span style="color:#2ecc71;">Products</span></h1>
+      <p class="lead text-muted">Fresh picks just for you</p>
+    </div>
+  </div>
+
+  <div class="container py-5">
+    <div class="row g-4">
+      @for (item of data; track item.id) {
+        <div class="col-12 col-md-4">
+          <app-card [product]="item"></app-card>
+        </div>
+      } @empty {
+        <p class="text-center text-muted">No products found.</p>
+      }
+    </div>
+  </div>
+</div>

@@ -1,0 +1,20 @@
+.contact-hero {
+  background: linear-gradient(180deg, #f0fff4, #fff);
+  min-height: 200px;
+}
+
+.info-card {
+  background: #f9f9f9;
+  border: 2px solid #eee;
+  transition: all 0.3s ease;
+}
+
+.info-card:hover {
+  border-color: #2ecc71;
+  transform: translateX(5px);
+}
+
+.form-control:focus {
+  border-color: #2ecc71;
+  box-shadow: 0 0 0 0.2rem rgba(46,204,113,0.15);
+}

@@ -1,0 +1,20 @@
+.accordion-section {
+  background-color: #f0fff4;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #1b4332;
+  color: white;
+}
+
+.accordion-button:not(.collapsed)::after {
+  filter: invert(1);
+}
+
+.accordion-button:focus {
+  box-shadow: none;
+}
+
+.accordion-button {
+  font-weight: 600;
+}

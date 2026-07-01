@@ -1,0 +1,10 @@
+.detail-img-box {
+  background: #f9f9f9;
+  border-radius: 20px;
+  border: 2px solid #eee;
+}
+
+.detail-img {
+  max-height: 380px;
+  object-fit: contain;
+}

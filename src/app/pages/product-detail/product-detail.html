@@ -1,0 +1,27 @@
+<div style="margin-top: 56px;">
+  <div class="container py-5" *ngIf="product">
+    <div class="row g-5 align-items-center">
+      <div class="col-md-6 text-center">
+        <div class="detail-img-box p-4">
+          <img [src]="product.image" class="img-fluid detail-img" alt="Product">
+        </div>
+      </div>
+      <div class="col-md-6">
+        <p class="text-uppercase text-muted small">{{ product.category }}</p>
+        <h2 class="fw-bold mb-3">{{ product.title }}</h2>
+        <span class="badge bg-success mb-3">{{ product.rating.rate }} ⭐ ({{ product.rating.count }} reviews)</span>
+        <h3 class="fw-bold mb-3" style="color:#2ecc71;">${{ product.price }}</h3>
+        <p class="text-muted mb-4">{{ product.description }}</p>
+        <div class="d-flex gap-3">
+          <button class="btn btn-success flex-grow-1 py-2 fw-bold">🛒 Add to Cart</button>
+          <button class="btn btn-outline-success py-2 fw-bold">❤️ Wishlist</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="text-center py-5" *ngIf="!product">
+    <div class="spinner-border text-success"></div>
+    <p class="mt-3 text-muted">Loading...</p>
+  </div>
+</div>

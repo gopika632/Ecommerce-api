@@ -1,0 +1,16 @@
+<div class="card h-100 border-0 shadow-sm product-card">
+  <div class="card-img-wrapper">
+    <img [src]="product?.image" class="card-img-top product-img" alt="Product">
+    <div class="card-overlay">
+      <button [routerLink]="['/product', product.id]" class="btn btn-success btn-sm px-3">Quick View</button>
+    </div>
+  </div>
+  <div class="card-body p-3">
+    <p class="text-muted small mb-1">{{ product?.category | titlecase }}</p>
+    <h6 class="card-title fw-bold">{{ product?.title | slice:0:30 }}...</h6>
+    <div class="d-flex justify-content-between align-items-center mt-3">
+      <span class="fw-bold fs-5" style="color:#2ecc71;">${{ product?.price }}</span>
+      <button [routerLink]="['/product', product.id]" class="btn btn-outline-success btn-sm px-3">Add 🛒</button>
+    </div>
+  </div>
+</div>
